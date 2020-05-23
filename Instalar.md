@@ -1,0 +1,43 @@
+### Requerimientos (Ubuntu 19.10 o 20.04)
+`$ apt-get install pkg-config libxml2 libxml2-dev libui-gx-mlcpp-dev build-essential patch ruby-dev zlib1g-dev liblzma-dev libmysqlclient-dev`
+
+`git clone git@github.com:CiudadFutura/mision.git`
+**Instalamos RVM**
+`curl -sSL https://get.rvm.io | bash`
+**Activamos **
+`source /home/<user>/.rvm/scripts/rvm`
+`rvm install ruby-2.7.1`
+`rvm use  ruby-2.7.1`
+`gem install bundler:2.1.4`
+`gem install pkg-config -v "~> 1.1"`
+`sudo ln /bin/mkdir /usr/bin/mkdir`
+`bundler install`
+
+_esto no hace falta, se deja como nota_
+`bundle config build.nokogiri --use-system-libraries`
+
+### Si hay q intalar Mysql
+`sudo apt install mysql-server`
+`sudo mysql_secure_installation`
+`sudo mysql -u root`
+`> CREATE USER 'user'@'localhost' IDENTIFIED BY 'pass';`
+`> GRANT ALL PRIVILEGES ON mision_dev.* TO 'user'@'localhost';`
+`> FLUSH PRIVILEGES;`
+
+**Modificar set config/database.yml **
+`development:`
+  `<<: *default`
+  `encoding: utf8`
+  `database: mision_dev`
+  `host: localhost`
+  `username: user`
+  `password: pass`
+
+_Si hay q crear la base_
+`$ bundle exec rake db:create`
+_migrar la db_
+`$ bundle exec rake db:migrate`
+`$ bundle exec rake seed:migrate`
+
+_**Correr APP**_
+`$ rails s`
