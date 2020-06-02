@@ -1,5 +1,5 @@
 ### Requerimientos (Ubuntu 19.10 o 20.04)  
-`$ apt-get install pkg-config libxml2 libxml2-dev libui-gxmlcpp-dev build-essential patch ruby-dev zlib1g-dev liblzma-dev libmysqlclient-dev`  
+`$ apt-get install pkg-config libxml2 libxml2-dev libui-gxmlcpp-dev build-essential patch ruby-dev zlib1g-dev liblzma-dev libmysqlclient-dev libreadline6-dev curl libreadline-dev`  
 
 `git clone git@github.com:CiudadFutura/mision.git`  
 **Instalamos RVM**  
