@@ -1,9 +1,9 @@
 ### Requerimientos (Ubuntu 19.10 o 20.04)  
 `$ apt-get install pkg-config libxml2 libxml2-dev libui-gxmlcpp-dev build-essential patch ruby-dev zlib1g-dev liblzma-dev libmysqlclient-dev 
 libreadline6-dev curl libreadline-dev npm`  
-`sudo apt remove cmdtest`
-`sudo apt remove yarn`
-`sudo npm install -g yarn`
+`sudo apt remove cmdtest`  
+`sudo apt remove yarn`  
+`sudo npm install -g yarn`  
 
 `git clone git@github.com:CiudadFutura/mision.git`  
 **Instalamos RVM**  
