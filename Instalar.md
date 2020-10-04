@@ -9,7 +9,7 @@ libreadline6-dev curl libreadline-dev npm`
 **Instalamos RVM**  
 `curl -sSL https://get.rvm.io | bash`  
 _Activamos_  
-`rvm install ruby-2.7.1`
+`rvm install ruby-2.7.1`  
 `rvm use  ruby-2.7.1`  
 `source ${HOME}/.rvm/scripts/rvm`  
 `gem install bundler:2.1.4`  
